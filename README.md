@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/AparneetDey/Leetcode-Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/AparneetDey/Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [1143-longest-common-subsequence](https://github.com/AparneetDey/Leetcode-Problems/tree/master/1143-longest-common-subsequence) |
+| [1844-replace-all-digits-with-characters](https://github.com/AparneetDey/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AparneetDey/Leetcode-Problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AparneetDey/Leetcode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/AparneetDey/Leetcode-Problems/tree/master/3863-minimum-operations-to-sort-a-string) |
